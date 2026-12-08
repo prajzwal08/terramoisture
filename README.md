@@ -10,7 +10,7 @@ AmeriFlux for 2016-2022.
 
 This repository contains the code and links to the trained weights and sample data used in:
 
-> Khanal, P., Zeng, Y., Beckers, J., Su, Z. TerraMoisture: satellite foundation-model embeddings reveal
+> Khanal, P., Zeng, Y., Beckers, J., Cai, J., Su, Z. TerraMoisture: satellite foundation-model embeddings reveal
 > global root-zone soil moisture dynamics across space and time. Submitted.
 
 ## Contents

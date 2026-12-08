@@ -8,6 +8,8 @@ authors:
     given-names: Yijian
   - family-names: Beckers
     given-names: Joost
+  - family-names: Cai
+    given-names: Jiangtao
   - family-names: Su
     given-names: Zhongbo
 license: MIT
@@ -31,6 +33,8 @@ preferred-citation:
       given-names: Yijian
     - family-names: Beckers
       given-names: Joost
+    - family-names: Cai
+      given-names: Jiangtao
     - family-names: Su
       given-names: Zhongbo
   status: submitted

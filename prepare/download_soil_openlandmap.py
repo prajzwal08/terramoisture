@@ -5,7 +5,6 @@ Reads only the 74×74 px window around each station from Cloud Optimized
 GeoTIFFs (COGs) on s3.opengeohub.org via HTTP range requests.
 
 Source: OpenLandMap-soildb (Hengl et al., 2026 ESSD)
-        https://doi.org/10.5281/zenodo.15470431
         COG server: https://s3.opengeohub.org/global-soil/
 
 Variables (21 channels = 3 depths × 7 properties, 2020-2022 composite):
