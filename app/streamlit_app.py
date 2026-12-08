@@ -193,6 +193,11 @@ least 6 hourly values. The depths were then averaged into the three model layers
 (5 and 10 cm), 10-30 cm (20 cm) and 30-100 cm (40 and 80 cm). No gaps were filled. A sensor that
 was moved counts as a separate location, each with its own period.
 
+**Land cover and soil.** Twente: land cover from the CBS land use map 2017 (Bestand Bodemgebruik),
+checked against the 2025 crop register (Basisregistratie Gewaspercelen), and soil from the station
+table of van der Velde et al. (2023), based on the BOFEK2020 soil map. Raam: land use and soil from
+Benninga et al. (2018). The classes are grouped into broad land-cover and soil types.
+
 **Model estimates.** TerraMoisture was trained on 2016-2022 in-situ observations from stations
 worldwide (ISMN, ICOS, AmeriFlux). No Dutch station was used in training, and the model was applied
 here without change. For each location the model estimated a 2.24 km × 2.24 km area centred on the
