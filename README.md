@@ -133,8 +133,8 @@ the token store and the normalisation statistics. The files they produced that t
 
 ## Dutch in-situ comparison
 
-The model was applied to Dutch in-situ networks that were not used in training. The dashboard in `app/`
-shows the Twente and Raam sites:
+The model was applied to Dutch in-situ networks that were not used in training. The dashboard at
+https://terramoisture.streamlit.app shows the Twente and Raam sites. To run it locally:
 
 ```bash
 pip install -r app/requirements.txt
