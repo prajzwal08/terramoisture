@@ -1,0 +1,10 @@
+# Prediction in Google Colab (torch is preinstalled there)
+numpy
+pandas
+pyarrow
+scipy
+xarray
+netcdf4
+matplotlib
+zarr>=2.18,<3
+numcodecs<0.16

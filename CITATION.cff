@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "TerraMoisture"
+authors:
+  - family-names: Khanal
+    given-names: Prajwal
+  - family-names: Zeng
+    given-names: Yijian
+  - family-names: Beckers
+    given-names: Joost
+  - family-names: Su
+    given-names: Zhongbo
+license: MIT
+version: "1.0"
+date-released: "2026-12-08"
+repository-code: "https://github.com/prajzwal08/terramoisture"
+keywords:
+  - soil moisture
+  - foundation model
+  - TerraMind
+  - Sentinel-1
+  - Sentinel-2
+  - deep learning
+preferred-citation:
+  type: article
+  title: "TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time"
+  authors:
+    - family-names: Khanal
+      given-names: Prajwal
+    - family-names: Zeng
+      given-names: Yijian
+    - family-names: Beckers
+      given-names: Joost
+    - family-names: Su
+      given-names: Zhongbo
+  status: submitted

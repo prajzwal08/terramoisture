@@ -1,0 +1,22 @@
+# Downloads of the input data (Planetary Computer, Earth Engine, S5P-PAL, OpenLandMap).
+#   conda env create -f environment-download.yml && conda activate terramoisture-download
+name: terramoisture-download
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - xarray
+  - netcdf4
+  - rasterio
+  - rioxarray
+  - pyproj
+  - requests
+  - tqdm
+  - pip
+  - pip:
+    - pystac-client
+    - planetary-computer
+    - stackstac
+    - earthengine-api

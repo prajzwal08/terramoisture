@@ -1,0 +1,21 @@
+# Sentinel-2 cloud masks with SEnSeIv2 (cloud_masking_inference.py, filter_cloudy_tiles.py,
+# convert_satellite_to_zarr.py). SEnSeIv2 pins older timm / segmentation-models versions,
+# so it lives in its own environment.
+#   conda env create -f environment-cloudmask.yml && conda activate terramoisture-cloudmask
+name: terramoisture-cloudmask
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - rasterio
+  - xarray
+  - zarr=2.18
+  - numcodecs
+  - py-opencv
+  - tqdm
+  - pip
+  - pip:
+    - torch
+    - git+https://github.com/aliFrancis/SEnSeIv2.git@eba151dc2fcb9b0a5faa44b1b6f0158ef5426db5

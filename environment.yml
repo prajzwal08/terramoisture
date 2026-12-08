@@ -1,0 +1,31 @@
+# Model, data preparation (tokenisation, caches) and prediction.
+#   conda env create -f environment.yml && conda activate terramoisture
+name: terramoisture
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - xarray
+  - netcdf4
+  - h5py
+  - rasterio
+  - rioxarray
+  - pyproj
+  - geopandas
+  - scipy
+  - matplotlib
+  - requests
+  - tqdm
+  - zarr=2.18          # the stores use zarr v2 semantics (open_consolidated)
+  - numcodecs
+  - pyarrow
+  - py-opencv
+  - pip
+  - pip:
+    - --extra-index-url https://download.pytorch.org/whl/cu124
+    - torch==2.6.0+cu124
+    - terratorch==1.2.7   # TerraMind v1 base backbone
+    - timm==1.0.27
+    - einops==0.8.2
